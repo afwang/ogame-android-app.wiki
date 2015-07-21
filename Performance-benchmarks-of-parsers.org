@@ -1,0 +1,11 @@
+There are two important facts to consider when looking at parsing.
+
+1. Android devices come in a wide variety, ranging from low end devices (low memory, slower processor, etc.) to the high end devices (more memory than some of my laptops, with processors to match).
+2. Parsing is not a trivial task.
+
+For a game like Ogame, a few seconds difference of performance when using one implementation vs. another implementation can mean the difference between losing a chunk of your fleet and potentially months of work, or saving all that effort. It can also mean the difference between successfully ninja'ing, catching a returning fleet, or being completely missing the target. Thus, it is important for this project to consider the performance times of how HTML responses are parsed. These differences are likely to be trivial on more modern, higher-end devices, but the difference is amplified on lower end devices. Additionally, one of the original goals of this project is to allow those with lower end devices to play the game comfortably, since playing the game on the browser is likely to consume nearly all available memory (in the more extreme cases, the browser itself might be killed due to memory limitations).
+
+We will be using the EventParserTest instrumented unit test for benchmarks.
+
+|Device|JSoup|XmlPullParser|
+|Samsung Galaxy S2 Skyrocket - Android 4.3.1|1.781s|--|
