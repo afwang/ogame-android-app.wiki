@@ -7,5 +7,5 @@ For a game like Ogame, a few seconds difference of performance when using one im
 
 We will be using the EventParserTest instrumented unit test for benchmarks.
 
-|Device|JSoup|XmlPullParser|
+|Device|JSoup 1.8.2|XmlPullParser|
 |Samsung Galaxy S2 Skyrocket - Android 4.3.1|1.781s|--|
