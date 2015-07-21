@@ -8,4 +8,5 @@ For a game like Ogame, a few seconds difference of performance when using one im
 We will be using the EventParserTest instrumented unit test for benchmarks.
 
 |Device|JSoup 1.8.2|XmlPullParser|
-|Samsung Galaxy S2 Skyrocket - Android 4.3.1|1.781s|--|
+|Samsung Galaxy S2 Skyrocket - Android 4.3.1|1.781s|3.261s*|
+\* Updating the pull parser implementation so that it passes the unit test requires an amount of work that is not necessary just for achieving some benchmarks. It has performed a partial parse of the data involved, and it yielded a time result of 3.261 seconds. This is plenty to show that the pull parser implementation is slower than JSoup 1.8.2's DOM parsing. The pull parser implementation can be found on branch "pull-parser-comp".
