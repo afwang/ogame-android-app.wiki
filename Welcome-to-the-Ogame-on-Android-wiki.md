@@ -1,0 +1,1 @@
+This wiki will be used to document various bits of information that are important to the project.
